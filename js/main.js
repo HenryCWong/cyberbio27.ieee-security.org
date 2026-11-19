@@ -3,7 +3,7 @@
         <div class="container">
             <nav>
                 <div class="logo">
-                    <a href="index.html"><img src="resources/images/logos/cyberbio26_medium.png" alt="CyberBio26" style="height: 60px;"></a>
+                    <a href="index.html"><img src="resources/images/logos/cyberbio27_medium.png" alt="CyberBio27" style="height: 60px;"></a>
                 </div>
                 <ul class="nav-links">
                     <li><a href="cfp.html" data-nav="cfp">Call for Papers</a></li>

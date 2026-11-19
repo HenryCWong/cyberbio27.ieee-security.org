@@ -1,10 +1,10 @@
 # CALL FOR PAPERS
-## First International Workshop on Cyberbiosecurity (CyberBio 2026)
-### Co-located with IEEE Symposium on Security and Privacy 2026
-#### May 21, 2026 | San Francisco, CA, USA
+## Second International Workshop on Cyberbiosecurity (CyberBio 2027)
+### Co-located with IEEE Symposium on Security and Privacy 2027
+#### May 20, 2027 | Montreal, Canada
 
 ## Overview
-The convergence of digital technologies and biological systems is driving the bioeconomy while introducing novel security risks that extend beyond traditional cybersecurity. The First International Workshop on Cyberbiosecurity (CyberBio 2026) brings together researchers, practitioners, and industry leaders to address the emerging security challenges at the intersection of cybersecurity and biological systems. As the bioeconomy increasingly relies on digital infrastructure, from DNA synthesis and laboratory automation to bioinformatics and supply chain management, new attack surfaces emerge that require specialized security frameworks transcending traditional cybersecurity boundaries. There is an growing need to adapt cybersecurity practices for biological systems. 
+The convergence of digital technologies and biological systems is driving the bioeconomy while introducing novel security risks that extend beyond traditional cybersecurity. The Second International Workshop on Cyberbiosecurity (CyberBio 2027) brings together researchers, practitioners, and industry leaders to address the emerging security challenges at the intersection of cybersecurity and biological systems. As the bioeconomy increasingly relies on digital infrastructure, from DNA synthesis and laboratory automation to bioinformatics and supply chain management, new attack surfaces emerge that require specialized security frameworks transcending traditional cybersecurity boundaries. There is an growing need to adapt cybersecurity practices for biological systems. 
 This workshop focuses on protecting biological research, biomanufacturing, and bioeconomic infrastructure from digital threats and on promoting secure-by-design approaches for emerging biotechnologies. It is a premier forum fostering collaboration between the cybersecurity community and biotechnology stakeholders.
 
 ## Topics of Interest
@@ -81,31 +81,27 @@ We invite submissions on all aspects of cyberbiosecurity, including but not limi
 
 ### Important Dates
 All deadlines are 23:59:59 AoE (UTC-12)
-*	Paper Submission Deadline: January 30, 2026
-*	Notification of Acceptance: February 27, 2026
-*	Camera-Ready Papers Due: April 10, 2026
-*	Workshop Date: May 21, 2026
+*	Paper Registration Deadline: January 22, 2027
+*	Paper Submission Deadline: January 29, 2027
+*	Notification of Acceptance: February 19, 2027
+*	Camera-Ready Papers Due: April 8, 2027
+*	Presentation Abstracts Due: April 8, 2027
+*	Presentation Abstracts Notification: April 22, 2027
+*	Workshop Date: May 20, 2027
 
 ## Workshop Organizers
-**General Chair**
-*	Whitney Bowman-Zatzkin, BIO-ISAC, USA
-**Program Committee Chairs**
-*	Prof. Rami Puzis, Ben-Gurion University of the Negev, Israel
-*	Dr. Jacob Beal, RTX BBN Technologies, USA
-**Publicity and External Relations Chairs**
-*	Prof. David Molik, Kansas State University, USA
-*	Tessa Alexanian, International Biosecurity and Biosafety Initiative for Science (IBBIS)
+*To be announced*
 
 ### Program Committee
-*The full list is to be announced soon*
+*To be announced*
 The workshop program committee includes leading experts from cybersecurity, biotechnology, and policy communities representing academia, industry, and government organizations worldwide. (Full list available on workshop website)
 
 ## Contact information 
-For questions regarding submissions or the workshop, please contact: cyberbio2026-chairs@ieee-security.org
+For questions regarding submissions or the workshop, please contact: cyberbio27-chairs@ieee-security.org
 
 **Follow us on social media:**
-•	Twitter (X): @CyberBio2026
+•	Twitter (X): @CyberBio2027
 •	LinkedIn: CyberBio Workshop
 
-**Website:** https://cyberbio2026.ieee-security.org
+**Website:** https://cyberbio27.ieee-security.org
 
